@@ -1,0 +1,44 @@
+# Hermes direct Git backup ignores
+
+# Sensitive plaintext files are encrypted to *.enc before commit.
+.env
+auth.json
+
+# Runtime locks and temporary files.
+auth.lock
+gateway.lock
+gateway.pid
+kanban.db.init.lock
+*.lock
+*.tmp
+*.swp
+*.db-wal
+*.db-shm
+.DS_Store
+
+# Hermes config backup snapshots can be recreated or inspected locally if needed.
+config.yaml.bak.*
+
+# Logs and generated caches.
+logs/
+*.log
+cache/
+audio_cache/
+image_cache/
+context_length_cache.yaml
+models_dev_cache.json
+ollama_cloud_models_cache.json
+provider_models_cache.json
+
+# Runtime gateway/process state.
+gateway/
+gateway_state.json
+processes.json
+
+# Generated local execution sandboxes.
+sandboxes/
+
+# Install/runtime artifacts that can be recreated by the Hermes installer.
+hermes-agent/
+node/
+bin/
